@@ -29,6 +29,16 @@ A powerful cross-platform desktop application for converting TGS (Telegram Stick
 
 ---
 
+### macOS / Telegram additions in this fork
+
+- Native Apple Silicon (`osx-arm64`) self-contained publishing
+- `.tgs`, `.json`, and `.lottie` preview and conversion
+- Telegram Animated Sticker, Video Sticker, Animated Emoji, and Video Emoji presets
+- Telegram source/output validation, including duration, dimensions, size, FPS, codec, and alpha checks
+- VP9 WebM export with alpha support and single/batch validation workflows
+
+---
+
 ### 📝 System Requirements
 ---
 Install the following dependencies and ensure they are available in your PATH:
